@@ -1,0 +1,9 @@
+crewai>=0.100.0
+crewai-tools
+google-genai
+python-dotenv
+pydantic
+streamlit
+pandas
+plotly
+duckduckgo-search
