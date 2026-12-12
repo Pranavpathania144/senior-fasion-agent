@@ -1,1 +1,1 @@
-Created this eashy shop AI
+Created this easy shop AI
